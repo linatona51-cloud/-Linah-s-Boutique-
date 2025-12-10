@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Linah's Boutique🎀</title>
+  <link rel="icon" href="images/favicon.ico">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+  <header>
+    <div class="site-inner header-inner">
+      <a href="index.html" class="brand" aria-label="Linah's Boutique home">
+        <img src="./linah.png" alt="Linah's Boutique logo" class="logo">
+      </a>
+
+      <nav aria-label="Main navigation">
+        <button id="navToggle" class="nav-toggle" aria-expanded="false">☰</button>
+        <ul class="nav-list">
+          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="products.html">Products</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <section class="about">
+<h2>Our Story</h2>
+<p>Linah's Boutique was created to bring fun, trendy, and affordable fashion to teens and young adults. We believe everyone deserves to feel confident in their style.</p>
+</section>
+      </nav>
+      <button id="themeToggle" class="btn theme-btn" aria-pressed="false">Dark</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="hero">
+      <div class="hero-inner site-inner">
+        <div class="hero-text">
+          <h1>Glow in every season</h1>
+          <p class="lead">Trendy, affordable outfits for teens & young adults.</p>
+          <a class="btn btn-cta" href="products.html">Shop Now</a>
+        </div>
+        <div class="hero-media">
+          <div class="carousel" id="heroCarousel">
+            <div class="slide active" style="background-image:url('images/hero1.jpg')" aria-hidden="false"></div>
+            <div class="slide" style="background-image:url('images/hero2.jpg')" aria-hidden="true"></div>
+            <div class="slide" style="background-image:url('images/hero3.jpg')" aria-hidden="true"></div>
+            <button class="carousel-prev" aria-label="Previous slide">‹</button>
+            <button class="carousel-next" aria-label="Next slide">›</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="site-inner features">
+      <h2>Featured collections</h2>
+      <ul class="grid cards">
+        <li class="card">
+          <img src="./dress.jpeg" alt="Floral dress">
+          <h3>Floral Dress</h3>
+          <p class="price">$25</p>
+          <a href="products.html" class="btn btn-outline">Buy</a>
+        </li>
+        <li class="card">
+          <img src="./Hoodie.jpeg" alt="Hoodie">
+          <h3>Cozy Hoodie</h3>
+          <p class="price">$22</p>
+          <a href="products.html" class="btn btn-outline">Buy</a>
+        </li>
+        <li class="card">
+          <img src="./jean.jpeg" alt="Jeans">
+          <h3>Blue Jeans</h3>
+          <p class="price">$30</p>
+          <a href="products.html" class="btn btn-outline">Buy</a>
+        </li>
+      </ul>
+    </section>
+
+    <section class="site-inner cta">
+      <h2>Ready to refresh your wardrobe?</h2>
+      <p>Book a style consultation or order directly online.</p>
+      <a href="contact.html" class="btn btn-cta">Contact Us</a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="site-inner footer-inner">
+      <address>
+        <strong>Linah's Boutique</strong><br>
+        Email: <a href="linatona51@gmail.com">linatona51@gmail.com</a><br>
+        Phone: +250 788904542
+      </address>
+      <nav aria-label="Footer links">
+        <ul class="footer-links">
+          <li><a href="about.html">About</a></li>
+          <li><a href="products.html">Products</a></li>
+        </ul>
+      </nav>
+    </div>
+    <p class="copyright">© <span id="year"></span> Linah's Boutique🎀</p>
+  </footer>
+
+  <script src="./js/script.js" defer></script>
+</body>
+</html>

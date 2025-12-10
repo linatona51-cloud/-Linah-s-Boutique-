@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Contact — Linah's Boutique</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header> ... </header>
+
+  <main class="site-inner">
+    <section aria-labelledby="contactTitle">
+      <h1 id="contactTitle">Contact & Booking</h1>
+      <p class="lead">Send your booking request and preferred dates we usually reply within 48 hours.</p>
+
+      <form id="contactForm" novalidate>
+        <div class="form-row">
+          <label>
+            Full name
+            <input id="name" name="name" type="text" required minlength="2" />
+          </label>
+          <label>
+            Email
+            <input id="email" name="email" type="email" required />
+          </label>
+        </div>
+
+        <label>
+          Service
+          <select id="service" name="service" required>
+            <option value="">Choose a service</option>
+            <option value="portrait">Portrait — $25</option>
+            <option value="party">Party Outfit — $40</option>
+            <option value="bundle">Bundle (3 items) — $60</option>
+          </select>
+        </label>
+
+        <label>
+          Preferred date
+          <input id="date" name="date" type="date" />
+        </label>
+
+        <label>
+          Message
+          <textarea id="message" name="message" rows="5" required minlength="10"></textarea>
+        </label>
+
+        <div class="form-actions">
+          <button type="submit" class="btn btn-cta">Send</button>
+          <button type="reset" class="btn btn-outline">Reset</button>
+        </div>
+      </form>
+
+    </section>
+  </main>
+
+  <footer> ... <!-- same footer block --> </footer>
+  <script src="js/script.js" defer></script>
+</body>
+</html>
